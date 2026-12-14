@@ -1,0 +1,21 @@
+import pandas as pd 
+data={"name":["bhanu","vijaya","charmi","vana"],
+      "Dept":["MCA","MBA","BCA","MSC"],
+      "Marks":[90,85,75,95]}
+df=pd.DataFrame(data)
+print(df)
+print(df.shape)
+print(df.head(2))
+print(df["Marks"].describe())
+print(df[["name","Marks"]].head(3))
+print(df.loc[1,"name"])
+print(df.iloc[0:2,0:2])
+print(df[df["Marks"]>80])
+print(df[(df["Dept"]=="MSC")&(df["Marks"]==95)])
+df["pass"]=df["Marks"]>=80
+df["Bonus"]=df["Marks"]+5
+df=df.drop(columns=["Bonus"])
+df.loc[4]=["kriti","MCA",84,True]
+print(df.tail(3))
+print(df.sort_values("Marks",ascending=False).head(3))
+print(df["Dept"].value_counts())
