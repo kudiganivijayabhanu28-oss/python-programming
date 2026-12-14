@@ -1,0 +1,6 @@
+import pandas as pd
+s=pd.Series([82,67,91],index=["Bhanu","vijaya","charmi"])
+print(s)
+print(s["vijaya"],s.mean())
+print(s[s>70])
+print(s.max(),s.idxmin())
