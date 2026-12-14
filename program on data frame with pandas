@@ -1,0 +1,9 @@
+import pandas as pd 
+data={"name":["bhanu","vijaya","charmi","vana"],
+      "Dept":["MCA","MBA","BCA","MSC"],
+      "Marks":[90,85,75,95]}
+df=pd.DataFrame(data)
+print(df)
+print(df.shape)
+print(df.head(2))
+print(df["Marks"].describe())
